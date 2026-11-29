@@ -8,9 +8,9 @@
   <details> 
   <summary> ꫂ❁ Would you like to see what your precript says ?</summary> 
     ·༻❀༺·
-    <p>$\color{#f3f1eb}{\textsf{Open to C + H always and encouraged, even if I don't have it in my name ! Please do not fret, I do find comfort in them . .}}$</p>
-    <p>$\color{#f3f1eb}{\textsf{Refrain from talking to me in public chat, use whisper ,,}}$</p>
-    <p>$\color{#f3f1eb}{\textsf{This is because I'm often offtab and might miss your messages ,,}}$</p>
+    <p>$\color{#f3f1eb}{\textsf{Open to C + H always and encouraged, cudcomf . .}}$</p>
+    <p>$\color{#f3f1eb}{\textsf{Use whisper to talk 2 me ,,}}$</p>
+    <p>$\color{#f3f1eb}{\textsf{This is because I'm offtab and might miss your messages ,,}}$</p>
     ·༻❀༺·
 </details>
 </div>
