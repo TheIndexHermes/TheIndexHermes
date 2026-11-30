@@ -10,7 +10,7 @@
     ·༻❀༺·
     <p>$\color{#f3f1eb}{\textsf{Open to C + H always and encouraged, cudcomf . .}}$</p>
     <p>$\color{#f3f1eb}{\textsf{Use whisper to talk 2 me ,,}}$</p>
-    <p>$\color{#f3f1eb}{\textsf{This is because I'm offtab and might miss your messages ,,}}$</p>
+    <p>$\color{#f3f1eb}{\textsf{This is because I'm offtab and might miss your msg ,,}}$</p>
     ·༻❀༺·
 </details>
 </div>
